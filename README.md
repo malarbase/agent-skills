@@ -22,10 +22,11 @@ skills/
 - **frontend-design** - Create distinctive, production-grade frontend interfaces with high design quality
 - **skill-creator** - Guide for creating effective skills
 
-### malar (14 skills)
+### malar (15 skills)
 - **3d-rendering** - How to generate 3D visualizations from floorplan DSL files
 - **doc-with-diagrams** - Convert markdown documents with ASCII/text diagrams into professional Word documents with embedded Mermaid diagrams
 - **experiment-log** - Proactively log infrastructure, performance, and integration experiments to a structured experiments
+- **grill-me** - A relentless interview to sharpen a plan or design
 - **grilling** - Grill the user relentlessly about a plan, decision, or idea
 - **gsuite** - Standalone Google Workspace CLI for Docs, Drive, Sheets, Calendar, and Gmail operations via googleapis
 - **maintain-skills** - Maintain Skills and Agents
