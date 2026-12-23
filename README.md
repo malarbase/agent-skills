@@ -22,18 +22,21 @@ skills/
 - **frontend-design** - Create distinctive, production-grade frontend interfaces with high design quality
 - **skill-creator** - Guide for creating effective skills
 
-### malar (11 skills)
+### malar (14 skills)
 - **3d-rendering** - How to generate 3D visualizations from floorplan DSL files
 - **doc-with-diagrams** - Convert markdown documents with ASCII/text diagrams into professional Word documents with embedded Mermaid diagrams
 - **experiment-log** - Proactively log infrastructure, performance, and integration experiments to a structured experiments
+- **grilling** - Grill the user relentlessly about a plan, decision, or idea
 - **gsuite** - Standalone Google Workspace CLI for Docs, Drive, Sheets, Calendar, and Gmail operations via googleapis
 - **maintain-skills** - Maintain Skills and Agents
 - **mcp-integration** - How to use the Floorplan MCP server for AI-powered floorplan manipulation
 - **md-collection-to-google-docs** - Convert a collection of interlinked markdown files into Google Docs with rendered diagrams, tables, and cross-references
+- **progressive-context** - Manages AI context files (CLAUDE
 - **repo-maintenance** - How to maintain the mermaid-floorplan monorepo
 - **skill-curator** - Publish and maintain curated skills in the agent-skills repository
 - **skill-installer** - Install AI agent skills from GitHub repositories into the current editor's skills directory
 - **speclife** - Automate spec-driven development workflows with git and GitHub
+- **tea-cli** - CLI tool for interacting with Gitea repositories
 
 ### obra (14 skills)
 - **brainstorming** - You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior
@@ -56,6 +59,25 @@ skills/
 
 ### softaworks (1 skill)
 - **mermaid-diagrams** - Comprehensive guide for creating software diagrams using Mermaid syntax
+
+### vercel-labs (1 skill)
+- **find-skills** - Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can
+
+### waynesutton (14 skills)
+- **avoid-feature-creep** - Prevent feature creep when building software, apps, and AI-powered products
+- **convex** - Umbrella skill for all Convex development patterns
+- **convex-agents** - Building AI agents with the Convex Agent component including thread management, tool integration, streaming responses, RAG patterns, and workflow orchestration
+- **convex-best-practices** - Guidelines for building production-ready Convex apps covering function organization, query patterns, validation, TypeScript usage, error handling, and the Zen of Convex design philosophy
+- **convex-component-authoring** - How to create, structure, and publish self-contained Convex components with proper isolation, exports, and dependency management
+- **convex-cron-jobs** - Scheduled function patterns for background tasks including interval scheduling, cron expressions, job monitoring, retry strategies, and best practices for long-running tasks
+- **convex-file-storage** - Complete file handling including upload flows, serving files via URL, storing generated files from actions, deletion, and accessing file metadata from system tables
+- **convex-functions** - Writing queries, mutations, actions, and HTTP actions with proper argument validation, error handling, internal functions, and runtime considerations
+- **convex-http-actions** - External API integration and webhook handling including HTTP endpoint routing, request/response handling, authentication, CORS configuration, and webhook signature validation
+- **convex-migrations** - Schema migration strategies for evolving applications including adding new fields, backfilling data, removing deprecated fields, index migrations, and zero-downtime migration patterns
+- **convex-realtime** - Patterns for building reactive apps including subscription management, optimistic updates, cache behavior, and paginated queries with cursor-based loading
+- **convex-schema-validator** - Defining and validating database schemas with proper typing, index configuration, optional fields, unions, and migration strategies for schema changes
+- **convex-security-audit** - Deep security review patterns for authorization logic, data access boundaries, action isolation, rate limiting, and protecting sensitive operations
+- **convex-security-check** - Quick security audit checklist covering authentication, function exposure, argument validation, row-level access control, and environment variable handling
 
 ## Skill Metadata
 
